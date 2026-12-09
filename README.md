@@ -1,12 +1,12 @@
 # Pre-Security — Networking, Linux & Windows Fundamentals
 
-[![Read online](https://img.shields.io/badge/Read%20online-Blue%20Team%20Notes-2747c9?logo=bookstack&logoColor=white)](https://ammaryasser28.github.io/?t=pre-security) ![Networking](https://img.shields.io/badge/Networking-informational) ![Linux](https://img.shields.io/badge/Linux-informational) ![Windows](https://img.shields.io/badge/Windows-informational)
+[![Read online](https://img.shields.io/badge/Read%20online-Blue%20Team%20Notes-2747c9?logo=bookstack&logoColor=white)](https://bnyasser.com/?t=pre-security) ![Networking](https://img.shields.io/badge/Networking-informational) ![Linux](https://img.shields.io/badge/Linux-informational) ![Windows](https://img.shields.io/badge/Windows-informational)
 
 Foundational notes covering what you need before starting a cybersecurity path: how the field and the SOC work, networking from the OSI model to subnetting, and the Linux and Windows fundamentals every analyst uses.
 
-📖 **Read it online:** every note in this repo is on [Blue Team Notes](https://ammaryasser28.github.io/?t=pre-security), with interactive diagrams, search across all four courses, and progress tracking.
+📖 **Read it online:** every note in this repo is on [Blue Team Notes](https://bnyasser.com/?t=pre-security), with interactive diagrams, search across all four courses, and progress tracking.
 
-> 🌐 **Language:** the notes are written in Arabic (Egyptian dialect), with every technical term and command kept in English. Each note also has a full English version: switch to **EN** at the top of [the site](https://ammaryasser28.github.io/?t=pre-security&lang=en).
+> 🌐 **Language:** the notes are written in Arabic (Egyptian dialect), with every technical term and command kept in English. Each note also has a full English version: switch to **EN** at the top of [the site](https://bnyasser.com/?t=pre-security&lang=en).
 
 ## Learning Path
 
